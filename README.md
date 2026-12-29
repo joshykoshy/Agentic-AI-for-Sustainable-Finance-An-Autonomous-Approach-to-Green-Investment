@@ -2,7 +2,9 @@
 
 ![FINESSE: an AI agent that weighs returns against sustainability](docs/cover.png)
 
-> An Autonomous Agentic AI Framework for Sustainable Portfolio Allocation and Green Investment Optimization.
+Green investing often means choosing between good returns and good ethics. We built FINESSE to show that trade-off clearly: it scores companies on both, ranks them with weights you choose, and lets you ask an AI agent questions about the results.
+
+I am a co-author of the paper. I worked on the project with [Mayank Tadepalli](https://github.com/mayankt411), who wrote the code in this repository, and our co-authors. This is a research project, not investment advice.
 
 [![Conference](https://img.shields.io/badge/Presented%20at-ISDIA%202026%20(Dubai)-blue)](https://link.springer.com)
 [![Framework](https://img.shields.io/badge/Framework-Streamlit%20%7C%20LangChain%20%7C%20Scikit--Learn-green)](#tech-stack)
@@ -12,7 +14,7 @@
 
 ## Research Presentation
 
-This repository contains the official codebase and experimental framework for the research paper:
+This is the code for our paper:
 
 > **"Agentic Artificial Intelligence for Sustainable Finance: An Autonomous Approach to Green Investment"**  
 > *Presented at:* **ISDIA 2026** — 10th International Conference on Information Systems Design and Intelligent Applications (Dubai, UAE)  
@@ -135,7 +137,7 @@ FINESSE/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/mayankt411/Agentic-AI-for-Sustainable-Finance-An-Autonomous-Approach-to-Green-Investment.git
+git clone https://github.com/joshykoshy/Agentic-AI-for-Sustainable-Finance-An-Autonomous-Approach-to-Green-Investment.git
 cd Agentic-AI-for-Sustainable-Finance-An-Autonomous-Approach-to-Green-Investment
 ```
 
