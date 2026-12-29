@@ -1,5 +1,7 @@
 # FINESSE: Financial Intelligence for Navigated ESG Evaluation and Strategy Engine
 
+![FINESSE: an AI agent that weighs returns against sustainability](docs/cover.png)
+
 > An Autonomous Agentic AI Framework for Sustainable Portfolio Allocation and Green Investment Optimization.
 
 [![Conference](https://img.shields.io/badge/Presented%20at-ISDIA%202026%20(Dubai)-blue)](https://link.springer.com)
